@@ -1,0 +1,6 @@
+TX-EX-8840	fund-custom-04	expense	Hall Rental	Events	Bob	-20000	INV-SMOKE-1	2026-12-24	e79434707268	70a7b3d4bcbb	verified
+TX-CN-1052	fund-custom-04	contribution	Alice — Dues	Dues	Alice	50000	REF-SMOKE-1	2026-12-24	7a8d4bcf2459	e79434707268	verified
+TX-CN-1051	fund-civic-01	contribution	Elena Vance — Dues	Dues	Elena Vance	840000	RCPT-2026-1048	2026-12-22	000000000000	3515d59c2a0b	verified
+TX-CN-1050	fund-civic-01	contribution	Harbor Credit Union — Grants	Grants	Harbor Credit Union	1200000	GRNT-2026-09	2026-12-15	3515d59c2a0b	bd9c5fbfa1b1	verified
+TX-EX-8839	fund-civic-01	expense	Solar Pathway Lighting Install	Infrastructure	Marcus Chen	-560000	INV-8834-SL	2026-12-19	bd9c5fbfa1b1	6bec8c074be5	verified
+TX-EX-8838	fund-civic-01	expense	Winter Food Drive Supplies	Relief	David Okafor	-315000	INV-8812-FD	2026-12-11	6bec8c074be5	a0c49ee0cafd	pending

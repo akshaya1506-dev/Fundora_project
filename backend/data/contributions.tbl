@@ -1,0 +1,3 @@
+CN-1052	fund-custom-04	Alice	alice@test.org	50000	Dues	Card	REF-SMOKE-1		2026-12-24	7a8d4bcf2459	e79434707268	verified
+CN-1051	fund-civic-01	Elena Vance	elena.vance@oakridge.org	840000	Dues	Bank Transfer	RCPT-2026-1048	Monthly dues collected from 42 verified households.	2026-12-22	000000000000	3515d59c2a0b	verified
+CN-1050	fund-civic-01	Harbor Credit Union	grants@harborcu.example	1200000	Grants	Bank Transfer	GRNT-2026-09	Year-end community matching grant.	2026-12-15	3515d59c2a0b	bd9c5fbfa1b1	verified

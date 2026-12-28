@@ -1,0 +1,9 @@
+NT-18	expense	New Expense Recorded	Hall Rental (INV-SMOKE-1) — verified.	0	2026-12-24 09:52:50 UTC
+NT-17	contribution	New Contribution Recorded	Alice contributed (REF-SMOKE-1).	0	2026-12-24 09:52:50 UTC
+NT-16	fund_update	Fund Restored	Smoke Test Pool restored to active.	0	2026-12-24 09:52:50 UTC
+NT-15	fund_update	Fund Archived	Smoke Test Pool moved to archive.	0	2026-12-24 09:52:50 UTC
+NT-14	fund_update	New Fund Created	Smoke Test Pool is now active.	0	2026-12-24 09:52:50 UTC
+NT-13	announcement	New Member Joined	Test Auditor joined Test Community.	0	2026-12-24 09:52:50 UTC
+NT-1	contribution	New Contribution Recorded	Elena Vance recorded $8,400.00 (RCPT-2026-1048).	0	2026-12-22 10:15:00 UTC
+NT-2	expense	Expense Pending Review	Winter Food Drive Supplies ($3,150.00) awaiting receipt review.	0	2026-12-11 14:40:00 UTC
+NT-3	announcement	Quarterly Transparency Review	Community town hall scheduled for January 10 at 6:00 PM.	1	2026-12-10 09:00:00 UTC
